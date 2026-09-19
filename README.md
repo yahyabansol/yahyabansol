@@ -116,53 +116,23 @@ AI & Automation
         ↓
 🚀 Building Bigger Things
 
-Every project is another island.
-Every skill is another weapon.
-The goal isn't to rush to the end of the Grand Line — it's to become strong enough to reach it.
 
-## 📊 GitHub Activity
+So that part becomes:
 
-I use GitHub to document my learning, experiment with new technologies, and build real projects.
-
-### 🏴‍☠️ Current Mission
-
-**Build → Learn → Improve → Ship**
-
-I'm focused on becoming a stronger Software Engineer by consistently turning what I learn into working projects.
-
----
-
-## 🎯 Current Mission Board
-
-| Area | Status |
-|---|---|
-| Programming Fundamentals | 🟢 Learning |
-| Java & OOP | 🟢 Learning |
-| Data Structures & Algorithms | 🟡 In Progress |
-| SQL & Databases | 🟢 Learning |
-| React | 🟢 Building |
-| Node.js | 🟢 Building |
-| Software Engineering | 🟢 Learning |
-| AI & Automation | 🟢 Exploring |
-
-## 🌐 Find Me
-
-- 💼 **Upwork:** [My Upwork Profile](https://www.upwork.com/freelancers/~01e17ef41635551732?mp_source=share)
-- 💻 **GitHub:** [@monkeydluffyop055](https://github.com/monkeydluffyop055)
-- 🔗 **LinkedIn:** [My LinkedIn Profile]((https://www.linkedin.com/in/muhammad-yahya-a91314407?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
----
-
-## 🏴‍☠️ The Dream
-
-I want to become an exceptional Software Engineer who can turn ideas into useful, reliable, and meaningful software.
-
-I'm still at the beginning of the journey.
-
-**The Grand Line is just beginning. 🌊**
-
----
-
-<p align="center">
-  <b>⚓ Build. Learn. Ship. Repeat.</b>
-</p>
+```markdown
+```text
+Programming Fundamentals
+        ↓
+Object-Oriented Programming
+        ↓
+Data Structures & Algorithms
+        ↓
+Database Systems
+        ↓
+Web Development
+        ↓
+Software Engineering
+        ↓
+AI & Automation
+        ↓
+🚀 Building Bigger Things
