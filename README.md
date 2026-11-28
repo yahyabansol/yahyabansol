@@ -8,6 +8,8 @@
 
 I am a **Software Engineer**, **Digital Product Architect**, and the **Founder of Bansol** — a digital solutions studio based in Abbottabad, Pakistan. I partner with businesses to take products from initial strategy and brand architecture through full-stack engineering and production launch.
 
+**Portfolio:** [yahyabansol.github.io](https://yahyabansol.github.io) &nbsp;·&nbsp; **Enquiries:** [useorenta@gmail.com](mailto:useorenta@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [in/muhammad-yahya-a91314407](https://www.linkedin.com/in/muhammad-yahya-a91314407)
+
 ---
 
 ### 01 — Bansol · Venture Overview
@@ -25,6 +27,8 @@ I am a **Software Engineer**, **Digital Product Architect**, and the **Founder o
 
 ### 02 — Selected Systems & Shipped Work
 
+- **[Architectural Monograph Portfolio](https://yahyabansol.github.io)** · [Source Code](https://github.com/yahyabansol/yahyabansol.github.io)  
+  Personal founder & engineering portfolio designed in Figma and built with React 19, Vite 8, Tailwind CSS v4, and Framer Motion.
 - **[Qissa Khwani](https://qissakhwaniabtd.netlify.app)** — *Live Hospitality Web Platform*  
   Brand-aligned culinary web experience and mobile-first digital menu engineered for an Abbottabad heritage restaurant.
 - **BusinessOS** — *Multi-Tenant SaaS & POS Architecture*  
@@ -35,7 +39,7 @@ I am a **Software Engineer**, **Digital Product Architect**, and the **Founder o
   Dual-pathway resort accommodation and specialty café digital experience designed in Figma and engineered for the web.
 - **NABA Coffee House** — *Digital Business Platform*  
   End-to-end digital brand and customer platform architected in TypeScript.
-- **[Frontier Grammar School](https://github.com/monkeydluffyop055-jpg/frontiergrammarschool.github.io)** — *Institutional Web Presence*  
+- **[Frontier Grammar School](https://github.com/yahyabansol/frontiergrammarschool.github.io)** — *Institutional Web Presence*  
   Clean, responsive front-end web platform for an educational institution.
 
 ---
@@ -45,7 +49,7 @@ I am a **Software Engineer**, **Digital Product Architect**, and the **Founder o
 ```text
 FRONTEND & INTERFACE    TypeScript · JavaScript (ES6+) · React · HTML5 · CSS3 · Tailwind CSS · Framer Motion
 SYSTEMS & DATA          Java · C · SQL · PostgreSQL / Supabase · Relational Schema Design
-DESIGN & DELIVERY       Figma Design Systems · Git · GitHub · Vite · Vercel · Netlify
+DESIGN & DELIVERY       Figma Design Systems · Git · GitHub Actions · Vite · Vercel · Netlify
 OPERATING STANDARD      Precision · Discipline · Reliability · Craft · Consistency · Integrity
 ```
 
@@ -53,5 +57,6 @@ OPERATING STANDARD      Precision · Discipline · Reliability · Craft · Consi
 
 ### 04 — Direct Channels
 
+- **Portfolio:** [https://yahyabansol.github.io](https://yahyabansol.github.io)
 - **Project & Venture Enquiries:** [useorenta@gmail.com](mailto:useorenta@gmail.com)
 - **LinkedIn:** [linkedin.com/in/muhammad-yahya-a91314407](https://www.linkedin.com/in/muhammad-yahya-a91314407)
