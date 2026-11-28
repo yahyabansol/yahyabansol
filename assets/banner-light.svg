@@ -1,0 +1,52 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammad Yahya — Founder of Bansol, Software Engineer, Digital Product Architect">
+  <defs>
+    <pattern id="grid-light" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#071A12" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Archival Paper Outer Card -->
+  <rect x="1" y="1" width="1198" height="358" rx="18" fill="#F6F5F0" stroke="#071A12" stroke-opacity="0.16" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="358" rx="18" fill="url(#grid-light)"/>
+
+  <!-- Exposed Vertical Grid Rails -->
+  <line x1="64" y1="1" x2="64" y2="359" stroke="#071A12" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="440" y1="1" x2="440" y2="359" stroke="#071A12" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="820" y1="1" x2="820" y2="359" stroke="#071A12" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="1136" y1="1" x2="1136" y2="359" stroke="#071A12" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Top Telemetry Rail -->
+  <line x1="64" y1="62" x2="1136" y2="62" stroke="#071A12" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="64" y="42" fill="#4A5A52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2.2">
+    01 — ARCHITECTURAL MONOGRAPH
+  </text>
+
+  <!-- Status Pill Top Right -->
+  <rect x="932" y="24" width="204" height="26" rx="13" fill="#071A12"/>
+  <circle cx="950" cy="37" r="4" fill="#4ADE80"/>
+  <text x="963" y="41" fill="#F6F5F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">
+    BANSOL STUDIO · PKT
+  </text>
+
+  <!-- Monumental Name & Counter-Axis Typography -->
+  <text x="64" y="160" fill="#071A12" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="74" font-weight="700" letter-spacing="-3.2">
+    MUHAMMAD YAHYA<tspan fill="#16A34A">.</tspan>
+  </text>
+
+  <text x="66" y="212" fill="#4A5A52" font-family="Georgia, 'Times New Roman', Times, serif" font-size="31" font-style="italic" letter-spacing="-0.3">
+    Founder of Bansol  ·  Software Engineer  ·  Digital Product Architect
+  </text>
+
+  <text x="66" y="252" fill="#071A12" fill-opacity="0.75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
+    Designing, architecting, and shipping high-craft web platforms, brand systems, and custom business software.
+  </text>
+
+  <!-- Bottom Architectural Ledger -->
+  <line x1="64" y1="292" x2="1136" y2="292" stroke="#071A12" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="64" y="324" fill="#4A5A52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">
+    WEB PLATFORMS   /   BRAND &amp; UI/UX   /   CUSTOM SOFTWARE   /   SAAS &amp; POS SYSTEMS
+  </text>
+  <text x="1136" y="324" text-anchor="end" fill="#071A12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">
+    ABBOTTABAD, PAKISTAN
+  </text>
+</svg>
