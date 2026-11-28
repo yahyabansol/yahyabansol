@@ -1,183 +1,57 @@
-# 🏴‍☠️ Muhammad Yahya
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Muhammad Yahya — Founder of Bansol · Software Engineer · Digital Product Architect" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-### ⚓ Software Engineering Student • Web Developer • Builder
+<br />
 
-> **“The Grand Line of code has just begun.”**
-
-I'm Muhammad Yahya, a Software Engineering student at **COMSATS University Islamabad, Abbottabad Campus**, building my skills one project at a time.
-
-I'm interested in **software engineering, web development, databases, AI tools, and automation** — and I'm documenting the journey as I go.
-
----
-
-## 🌊 The Voyage
-
-**Programming → OOP → DSA → Databases → Web Development → Software Engineering → AI & Automation**
-
-**The Grand Line is just beginning.**
+I am a **Software Engineer**, **Digital Product Architect**, and the **Founder of Bansol** — a digital solutions studio based in Abbottabad, Pakistan. I partner with businesses to take products from initial strategy and brand architecture through full-stack engineering and production launch.
 
 ---
 
-## ⚔️ Tech Stack
+### 01 — Bansol · Venture Overview
 
-### 💻 Languages
-- C
-- Java
-- JavaScript
-- SQL
+**Bansol** designs and engineers end-to-end digital infrastructure for hospitality brands, growing enterprises, and modern operators — uniting visual authority with maintainable code.
 
-### 🌐 Web Development
-- HTML
-- CSS
-- React
-- Node.js
-- Responsive Web Design
-- UI/UX Design
-
-### 🛠️ Tools & Development
-- Git
-- GitHub
-- VS Code
-- NetBeans
-- MySQL
-
-### 🤖 AI & Automation
-- ChatGPT
-- Google AI Studio
-- Claude
-- AI-assisted development
+| Discipline | Engineering & Design Scope |
+| :--- | :--- |
+| **Web Platforms** | High-speed marketing architectures and interactive web applications built on React, TypeScript, and modern CSS systems. |
+| **Brand & UI/UX** | Tokenized Figma design systems, typographic direction, and responsive interface architecture (`320px`–`1920px`). |
+| **Custom Software** | Multi-tenant SaaS systems, POS & inventory operations, and tailored internal workflows backed by relational databases. |
+| **E-commerce & Hospitality** | Digital storefronts, mobile-first culinary menus, and friction-free reservation & ordering flows. |
 
 ---
 
-## 🚀 Featured Projects
+### 02 — Selected Systems & Shipped Work
 
-### 🍽️ Qissa Khwani — Modern Restaurant Website
-
-A modern, responsive restaurant website focused on visual presentation, smooth navigation, and a polished user experience.
-
-**Tech:** HTML • CSS • JavaScript
-
-🔗 [Live Website](https://qissakhwaniabtd.netlify.app/)
-
----
-
-### ☕ Cladium Café & Resort — Premium Hospitality Website
-
-A premium hospitality website concept designed to showcase the café, resort experience, services, and brand identity through a modern interface.
-
-**Tech:** HTML • CSS • JavaScript
+- **[Qissa Khwani](https://qissakhwaniabtd.netlify.app)** — *Live Hospitality Web Platform*  
+  Brand-aligned culinary web experience and mobile-first digital menu engineered for an Abbottabad heritage restaurant.
+- **BusinessOS** — *Multi-Tenant SaaS & POS Architecture*  
+  Modular business management, point-of-sale, and customizable web operations platform built in TypeScript.
+- **[LCS | Coffee & Art](https://lcs-coffee-and-art.vercel.app)** — *Café Operations & Inventory System*  
+  Full-stack POS, order workflow, and inventory management application built with React, TypeScript, and Supabase.
+- **Cladium Café & Resort** — *Hospitality Web Platform*  
+  Dual-pathway resort accommodation and specialty café digital experience designed in Figma and engineered for the web.
+- **NABA Coffee House** — *Digital Business Platform*  
+  End-to-end digital brand and customer platform architected in TypeScript.
+- **[Frontier Grammar School](https://github.com/monkeydluffyop055-jpg/frontiergrammarschool.github.io)** — *Institutional Web Presence*  
+  Clean, responsive front-end web platform for an educational institution.
 
 ---
 
-### 🍗 KFC Website Reimagined
-
-An independent restaurant website redesign concept focused on modern UI, product presentation, responsive layouts, and clear calls-to-action.
-
-**Tech:** HTML • CSS • JavaScript
-
-> ⚠️ This is an independent redesign concept and is not affiliated with or an official website of KFC.
-
----
-
-### 🏰 Sherian Family — Community Platform
-
-A community-focused platform designed to organize profiles, information, and connections in a modern digital experience.
-
-**Tech:** React • Node.js • JavaScript
-
----
-
-### 🧠 More Projects Coming Soon...
-
-I'm continuously building, experimenting, and learning new technologies.
-
----
-
-## 🧭 My Developer Journey
-
-I'm building my foundation in Software Engineering while turning what I learn into real projects.
-
-### 📍 Current Focus
-
-- 🧩 Strengthening Programming Fundamentals
-- ☕ Improving Java & Object-Oriented Programming
-- 🌐 Building modern web applications with React & Node.js
-- 🗄️ Learning Database Systems & SQL
-- ⚔️ Studying Data Structures & Algorithms
-- 🧠 Exploring AI-assisted development & automation
-- 🚀 Building and shipping real-world projects
-
-### 🗺️ The Road Ahead
+### 03 — Engineering Capabilities
 
 ```text
-Programming Fundamentals
-        ↓
-Object-Oriented Programming
-        ↓
-Data Structures & Algorithms
-        ↓
-Database Systems
-        ↓
-Web Development
-        ↓
-Software Engineering
-        ↓
-AI & Automation
-        ↓
-🚀 Building Bigger Things
+FRONTEND & INTERFACE    TypeScript · JavaScript (ES6+) · React · HTML5 · CSS3 · Tailwind CSS · Framer Motion
+SYSTEMS & DATA          Java · C · SQL · PostgreSQL / Supabase · Relational Schema Design
+DESIGN & DELIVERY       Figma Design Systems · Git · GitHub · Vite · Vercel · Netlify
+OPERATING STANDARD      Precision · Discipline · Reliability · Craft · Consistency · Integrity
 ```
 
-> Every project is another island.  
-> Every skill is another weapon.  
-> The goal isn't to rush to the end of the Grand Line — it's to become strong enough to reach it.
-
 ---
 
-## 📊 GitHub Activity
+### 04 — Direct Channels
 
-I use GitHub to document my learning, experiment with new technologies, and build real projects.
-
-### 🏴‍☠️ Current Mission
-
-**Build → Learn → Improve → Ship**
-
-I'm focused on becoming a stronger Software Engineer by consistently turning what I learn into working projects.
-
----
-
-## 🎯 Current Mission Board
-
-| Area | Status |
-|---|---|
-| Programming Fundamentals | 🟢 Learning |
-| Java & OOP | 🟢 Learning |
-| Data Structures & Algorithms | 🟡 In Progress |
-| SQL & Databases | 🟢 Learning |
-| React | 🟢 Building |
-| Node.js | 🟢 Building |
-| Software Engineering | 🟢 Learning |
-| AI & Automation | 🟢 Exploring |
-
----
-
-## 🌐 Find Me
-
-- 💼 **Upwork:** [My Upwork Profile](https://www.upwork.com/freelancers/~01e17ef41635551732)
-- 💻 **GitHub:** [@monkeydluffyop055](https://github.com/monkeydluffyop055)
-- 🔗 **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/muhammad-yahya-a91314407)
-
----
-
-## 🏴‍☠️ The Dream
-
-I want to become an exceptional Software Engineer who can turn ideas into useful, reliable, and meaningful software.
-
-I'm still at the beginning of the journey.
-
-**The Grand Line is just beginning. 🌊**
-
----
-
-<p align="center">
-  <b>⚓ Build. Learn. Ship. Repeat.</b>
-</p>
+- **Project & Venture Enquiries:** [useorenta@gmail.com](mailto:useorenta@gmail.com)
+- **LinkedIn:** [linkedin.com/in/muhammad-yahya-a91314407](https://www.linkedin.com/in/muhammad-yahya-a91314407)
