@@ -1,62 +1,33 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Muhammad Yahya — Founder of Bansol · Software Engineer · Digital Product Architect" src="./assets/banner-dark.svg" width="100%" />
-</picture>
+[![Muhammad Yahya — Problems in. Systems out. A night train crosses the hills of Abbottabad, Pakistan.](./assets/night-line.svg)](https://yahyabansol-github-io.vercel.app/)
 
-<br />
+I’m **Yahya**, founder of **Bansol** and a software engineering student at COMSATS Abbottabad. I build websites, custom apps and automations for businesses.
 
-I am a **Software Engineer**, **Digital Product Architect**, and the **Founder of Bansol** — a digital solutions studio based in Abbottabad, Pakistan. I partner with businesses to take products from initial strategy and brand architecture through full-stack engineering and production launch.
+**[Tell me what’s slowing you down on WhatsApp](https://wa.me/923316265176)** · [Portfolio](https://yahyabansol-github-io.vercel.app/) · [Email](mailto:useorenta@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-yahya-a91314407)
 
-**Portfolio:** [yahyabansol.github.io](https://yahyabansol.github.io) &nbsp;·&nbsp; **Enquiries:** [useorenta@gmail.com](mailto:useorenta@gmail.com) &nbsp;·&nbsp; **LinkedIn:** [in/muhammad-yahya-a91314407](https://www.linkedin.com/in/muhammad-yahya-a91314407)
+## The Problem Index
 
----
-
-### 01 — Bansol · Venture Overview
-
-**Bansol** designs and engineers end-to-end digital infrastructure for hospitality brands, growing enterprises, and modern operators — uniting visual authority with maintainable code.
-
-| Discipline | Engineering & Design Scope |
+| What I built | Try it |
 | :--- | :--- |
-| **Web Platforms** | High-speed marketing architectures and interactive web applications built on React, TypeScript, and modern CSS systems. |
-| **Brand & UI/UX** | Tokenized Figma design systems, typographic direction, and responsive interface architecture (`320px`–`1920px`). |
-| **Custom Software** | Multi-tenant SaaS systems, POS & inventory operations, and tailored internal workflows backed by relational databases. |
-| **E-commerce & Hospitality** | Digital storefronts, mobile-first culinary menus, and friction-free reservation & ordering flows. |
+| **Hazara Bites** · Paid client<br>Let diners browse the menu and put an order together on their phones. | [Sample menu](https://yahyabansol-github-io.vercel.app/portfolio/demo.html#menu) |
+| **Royal Palace Marquee** · Demo<br>Turn an event date and guest count into a WhatsApp enquiry. | [Live site](https://royal-palace-marquee-lovat.vercel.app/) · [Code](https://github.com/yahyabansol/royal-palace-marquee) |
+| **OOPVerse** · Demo<br>Give students a way to practise Java concepts and track their progress. | [Sample lesson](https://yahyabansol-github-io.vercel.app/portfolio/demo.html#lesson) · [Code](https://github.com/yahyabansol/oopverse) |
+| **AI Video Pipeline** · Demo<br>Automate the steps from a text prompt to a vertical video with Python and FFmpeg. | [Dry run](https://yahyabansol-github-io.vercel.app/portfolio/demo.html#video) · [Code](https://github.com/yahyabansol/ai-video-pipeline) |
+| **Interactive 3D** · Demo<br>Make a field of particles respond to a visitor’s movements. | [Sample scene](https://yahyabansol-github-io.vercel.app/portfolio/demo.html#three) · [Code](https://github.com/yahyabansol/interactive-3d) |
 
----
+<details>
+<summary><strong>Reading the code? Start here.</strong></summary>
 
-### 02 — Selected Systems & Shipped Work
+- [OOPVerse dashboard route](https://github.com/yahyabansol/oopverse/blob/main/server/src/routes/dashboard.ts) — how the server assembles a student’s progress.
+- [Particle field](https://github.com/yahyabansol/interactive-3d/blob/main/src/scene/ParticleField.tsx) — how React and Three.js share a scene.
+- [Video pipeline CLI](https://github.com/yahyabansol/ai-video-pipeline/blob/main/pipeline/cli.py) — where a command starts a video job.
+- [Portfolio source](https://github.com/yahyabansol/yahyabansol.github.io) — the site behind these previews.
 
-- **[Architectural Monograph Portfolio](https://yahyabansol.github.io)** · [Source Code](https://github.com/yahyabansol/yahyabansol.github.io)  
-  Personal founder & engineering portfolio designed in Figma and built with React 19, Vite 8, Tailwind CSS v4, and Framer Motion.
-- **[Qissa Khwani](https://qissakhwaniabtd.netlify.app)** — *Live Hospitality Web Platform*  
-  Brand-aligned culinary web experience and mobile-first digital menu engineered for an Abbottabad heritage restaurant.
-- **BusinessOS** — *Multi-Tenant SaaS & POS Architecture*  
-  Modular business management, point-of-sale, and customizable web operations platform built in TypeScript.
-- **[LCS | Coffee & Art](https://lcs-coffee-and-art.vercel.app)** — *Café Operations & Inventory System*  
-  Full-stack POS, order workflow, and inventory management application built with React, TypeScript, and Supabase.
-- **Cladium Café & Resort** — *Hospitality Web Platform*  
-  Dual-pathway resort accommodation and specialty café digital experience designed in Figma and engineered for the web.
-- **NABA Coffee House** — *Digital Business Platform*  
-  End-to-end digital brand and customer platform architected in TypeScript.
-- **[Frontier Grammar School](https://github.com/yahyabansol/frontiergrammarschool.github.io)** — *Institutional Web Presence*  
-  Clean, responsive front-end web platform for an educational institution.
+</details>
 
----
+## After hours
 
-### 03 — Engineering Capabilities
+[![Enter The Underground — a Bansol Night Line ticket to platform 01](./assets/ticket.svg)](https://yahyabansol-github-io.vercel.app/underground/)
 
-```text
-FRONTEND & INTERFACE    TypeScript · JavaScript (ES6+) · React · HTML5 · CSS3 · Tailwind CSS · Framer Motion
-SYSTEMS & DATA          Java · C · SQL · PostgreSQL / Supabase · Relational Schema Design
-DESIGN & DELIVERY       Figma Design Systems · Git · GitHub Actions · Vite · Vercel · Netlify
-OPERATING STANDARD      Precision · Discipline · Reliability · Craft · Consistency · Integrity
-```
+**[The Underground](https://yahyabansol-github-io.vercel.app/underground/)** · Personal demo · [Code](https://github.com/yahyabansol/yahyabansol.github.io/tree/main/public/underground)
 
----
-
-### 04 — Direct Channels
-
-- **Portfolio:** [https://yahyabansol.github.io](https://yahyabansol.github.io)
-- **Project & Venture Enquiries:** [useorenta@gmail.com](mailto:useorenta@gmail.com)
-- **LinkedIn:** [linkedin.com/in/muhammad-yahya-a91314407](https://www.linkedin.com/in/muhammad-yahya-a91314407)
+I hid a little game under my portfolio. When you reach my desk, listen to the weather. The terminal understands it.
